@@ -1,6 +1,6 @@
-# Firefly Asset Management Solution
+# Cloud Resource Management
 
-A DevOps Asset Management solution that analyzes differences between Infrastructure-as-Code (IaC) and actual cloud resources.
+A Cloud Resource Management solution that analyzes differences between Infrastructure-as-Code (IaC) and actual cloud resources.
 
 ## Features
 
