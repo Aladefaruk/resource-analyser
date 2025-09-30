@@ -1,0 +1,28 @@
+[
+  {
+    "id": "ec2-instance-001",
+    "type": "EC2Instance",
+    "name": "web-server-prod",
+    "region": "us-east-1",
+    "instanceType": "t3.medium",
+    "tags": {
+      "Environment": "production",
+      "Owner": "devops-team",
+      "totalAmount": "22kb"
+    },
+    "securityGroups": ["sg-12345", "sg-67890"],
+    "status": "running"
+  },
+  {
+    "id": "s3-bucket-001",
+    "type": "S3Bucket",
+    "name": "app-data-storage",
+    "region": "us-east-1",
+    "versioning": true,
+    "encryption": "AES256",
+    "tags": {
+      "Environment": "production",
+      "CostCenter": "engineering"
+    }
+  }
+]
